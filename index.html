@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Typing Speed Tester</h1>
+        <p class="subtitle">Test your typing speed and accuracy!</p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Time Left</h3>
+                <p id="time-display">60 seconds</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>WPM</h3>
+                <p id="wpm">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Accuracy</h3>
+                <p id="accuracy">100%</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Errors</h3>
+                <p id="errors">0</p>
+            </div>
+        </div>
+
+        <div class="typing-card">
+            <h3>Type the following passage:</h3>
+
+            <div id="sample-text"></div>
+
+            <textarea
+                id="typing-area"
+                placeholder="Start typing here..."
+                disabled
+            ></textarea>
+
+            <button id="start-btn">Start Test</button>
+            <button id="restart-btn">Restart</button>
+        </div>
+
+        <div id="result-card">
+            <h2>Test Results</h2>
+            <p id="final-wpm"></p>
+            <p id="final-accuracy"></p>
+            <p id="final-errors"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
